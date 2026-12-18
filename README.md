@@ -23,14 +23,6 @@
 - 說明：[projects/personal-project](projects/personal-project/README.md)
 - 程式碼：[GitHub — KaiYu2024/Photography](https://github.com/KaiYu2024/Photography)
 
-### 2. 內容自動產出與排程（示範）
-
-題目庫 → AI 產生 3 版草稿 → 人工審核 → 排程發佈 → 每週摘要。
-未經人工審核不自動發佈。
-
-- 說明：[projects/content-automation-demo](projects/content-automation-demo/README.md)
-- 備註：示範品牌為虛構品牌，非真實客戶案例。
-
 ## 聯絡方式
 
 - GitHub：[KaiYu2024](https://github.com/KaiYu2024)
