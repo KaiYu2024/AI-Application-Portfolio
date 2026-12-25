@@ -23,6 +23,13 @@
 - 說明：[projects/personal-project](projects/personal-project/README.md)
 - 程式碼：[GitHub — KaiYu2024/Photography](https://github.com/KaiYu2024/Photography)
 
+### 2. GenClip 創影工坊（團體專題）
+
+生成式 AI 短影音模組化平台，由團隊共同完成，含短影音生成、照片轉影片、故事短片生成與影片後製四個模組。我負責照片轉影片功能：上傳照片讓它動起來，生成前先做修圖前處理，以 Gemini 影像模型做圖文生成，並比較 Sora 與 Sora2 的生成成果。
+
+- 說明：[projects/group-project](projects/group-project/README.md)
+- 程式碼：[GitHub — KaiYu2024/ai_video_maker](https://github.com/KaiYu2024/ai_video_maker)
+
 ## 聯絡方式
 
 - GitHub：[KaiYu2024](https://github.com/KaiYu2024)
